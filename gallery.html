@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Galerie — Mes Photos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner container">
+      <a class="brand" href="index.html">Mon Portfolio</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">Accueil</a>
+        <a class="nav-link" href="gallery.html">Galerie</a>
+        <a class="nav-link" href="about.html">À propos</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <a href="https://www.instagram.com/visualby.matt/" aria-label="Instagram" class="social-link" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.2a4.8 4.8 0 100 9.6 4.8 4.8 0 000-9.6z" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="17.8" cy="6.2" r="0.9" fill="currentColor"/></svg>
+        </a>
+      </div>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="gallery-section">
+      <h2>Galerie</h2>
+      <div id="status" class="status" aria-live="polite">Chargement…</div>
+      <div id="filters" class="filters" aria-label="Filtres galerie"></div>
+      <div id="gallery" class="gallery"></div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lb-close" class="lb-btn lb-close" aria-label="Fermer">✕</button>
+    <button id="lb-prev" class="lb-btn lb-prev" aria-label="Image précédente">‹</button>
+    <img id="lb-img" src="" alt="Photo agrandie">
+    <div id="lb-caption" class="lb-caption"></div>
+    <button id="lb-next" class="lb-btn lb-next" aria-label="Image suivante">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Mon Portfolio Photo</small>
+    </div>
+  </footer>
+
+  <!-- Gallery uses js/images.json and the fallback in index.html when needed -->
+  <!-- Fallback incorporé de images.json pour les aperçus en file:// -->
+  <script id="images-data" type="application/json">
+{
+  "images": [
+    {
+      "src": "images/Paysage/P1150048.jpeg",
+      "name": "P1150048",
+      "category": "Paysage"
+    },
+    {
+      "src": "images/Paysage/P1140769.jpeg",
+      "name": "P1140769",
+      "category": "Paysage"
+    },
+    {
+      "src": "images/Paysage/P1140755.jpeg",
+      "name": "P1140755",
+      "category": "Paysage"
+    },
+    {
+      "src": "images/Portrait/2-P1150070.jpg",
+      "name": "2-P1150070",
+      "category": "Portrait"
+    },
+    {
+      "src": "images/Sportif/6-P1160527.jpg",
+      "name": "6-P1160527",
+      "category": "Sportif"
+    },
+    {
+      "src": "images/Sportif/8-P1160520.jpg",
+      "name": "8-P1160520",
+      "category": "Sportif"
+    },
+    {
+      "src": "images/Sportif/9-P1160508.jpg",
+      "name": "9-P1160508",
+      "category": "Sportif"
+    },
+    {
+      "src": "images/Animalier/P1170498.jpeg",
+      "name": "P1170498",
+      "category": "Animalier"
+    },
+    {
+      "src": "images/Animalier/P1170467.jpeg",
+      "name": "P1170467",
+      "category": "Animalier"
+    },
+    {
+      "src": "images/Animalier/P1170520.jpeg",
+      "name": "P1170520",
+      "category": "Animalier"
+    },
+    {
+      "src": "images/Automobile/photo2.jpg",
+      "name": "photo2",
+      "category": "Automobile"
+    },
+    {
+      "src": "images/Automobile/photo3.jpg",
+      "name": "photo3",
+      "category": "Automobile"
+    },
+    {
+      "src": "images/Automobile/photo1.jpg",
+      "name": "photo1",
+      "category": "Automobile"
+    }
+  ]
+}
+</script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Mon Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner container">
+      <a class="brand" href="index.html">Mon Portfolio</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">Accueil</a>
+        <a class="nav-link" href="gallery.html">Galerie</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <a href="https://www.instagram.com/visualby.matt/" aria-label="Instagram" class="social-link" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.2a4.8 4.8 0 100 9.6 4.8 4.8 0 000-9.6z" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="17.8" cy="6.2" r="0.9" fill="currentColor"/></svg>
+        </a>
+      </div>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="contact-page">
+      <h2>Contact</h2>
+      <p>Pour me contacter directement, remplissez le formulaire ci-dessous ou envoyez un email à <a href="mailto:matteo.carette66@gmail.com">matteo.carette66@gmail.com</a>.</p>
+
+      <form id="contact-form">
+        <label>Nom<br><input name="name" required></label>
+        <label>Email<br><input name="email" type="email" required></label>
+        <label>Message<br><textarea name="message" rows="6" required></textarea></label>
+        <p><button type="submit" class="btn-primary">Envoyer</button></p>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Mon Portfolio Photo</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const f = e.target;
+      const subject = encodeURIComponent('Contact — Mon Portfolio — ' + (f.name.value || ''));
+      const body = encodeURIComponent('Nom : ' + f.name.value + '\nEmail : ' + f.email.value + '\n\n' + f.message.value);
+      window.location.href = `mailto:matteo.carette66@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
